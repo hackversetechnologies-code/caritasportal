@@ -1,0 +1,3 @@
+- [x] Remove invalid late Google Fonts @import from src/app/globals.css
+- [x] Verify CSS imports are valid and no duplicate late @import remains
+- [ ] Run build to confirm parsing error is resolved
